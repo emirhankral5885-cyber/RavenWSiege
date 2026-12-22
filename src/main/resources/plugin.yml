@@ -1,0 +1,9 @@
+name: RavenWSiege
+version: 1.0
+main: net.ravenw.siege.RavenWSiege
+api-version: 1.20
+author: RavenW
+commands:
+  ravenw:
+    description: RavenW Siege ana komutu
+    usage: /ravenw siege
